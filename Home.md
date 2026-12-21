@@ -1,9 +1,15 @@
-PlateAlign public wiki.
+# PlateAlign
 
-Legal pages:
+Public wiki for the PlateAlign iOS app.
 
-- [Privacy Policy](Privacy-Policy)
-- [Terms of Service](Terms-of-Service)
-- [In-App Purchase Agreement](In-App-Purchase-Agreement)
+## Legal
 
-Support: support@platealign.app
+- [Privacy Policy](Privacy-Policy)（隐私协议）
+- [Terms of Service](Terms-of-Service)（用户协议）
+- [In-App Purchase Agreement](In-App-Purchase-Agreement)（内购协议）
+
+## App
+
+- Name: PlateAlign
+- Bundle ID: `app.platealign.ios`
+- Support: [support@platealign.app](mailto:support@platealign.app)
