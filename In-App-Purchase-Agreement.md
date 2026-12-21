@@ -2,7 +2,7 @@
 
 **App:** PlateAlign  
 **Last updated:** December 21, 2026  
-**Contact:** [support@platealign.app](mailto:support@platealign.app)
+**Contact:** [llrosslukeme@yahoo.com](mailto:llrosslukeme@yahoo.com)
 
 This In-App Purchase Agreement applies to Credit packs sold in PlateAlign through Apple In-App Purchase. It supplements the [Terms of Service](Terms-of-Service) and [Privacy Policy](Privacy-Policy).
 
@@ -59,4 +59,4 @@ We may change pack sizes, prices, or availability. Changes do not alter Credits 
 
 ## 8. Contact
 
-Billing or Credit questions: [support@platealign.app](mailto:support@platealign.app)
+Billing or Credit questions: [llrosslukeme@yahoo.com](mailto:llrosslukeme@yahoo.com)

@@ -2,7 +2,7 @@
 
 **App:** PlateAlign  
 **Effective:** December 21, 2026  
-**Contact:** [support@platealign.app](mailto:support@platealign.app)
+**Contact:** [llrosslukeme@yahoo.com](mailto:llrosslukeme@yahoo.com)
 
 This Privacy Policy explains how PlateAlign handles information when you use the app.
 
@@ -24,7 +24,7 @@ We do not embed third-party advertising SDKs, cross-app trackers, or data broker
 
 ## 4. Support Messages
 
-If you contact [support@platealign.app](mailto:support@platealign.app), we use the email address and message content only to respond to your request. We do not sell support correspondence.
+If you contact [llrosslukeme@yahoo.com](mailto:llrosslukeme@yahoo.com), we use the email address and message content only to respond to your request. We do not sell support correspondence.
 
 ## 5. Children’s Privacy
 
@@ -36,4 +36,4 @@ We may update this Privacy Policy. The effective date at the top of this page wi
 
 ## 7. Contact
 
-Questions about privacy: [support@platealign.app](mailto:support@platealign.app)
+Questions about privacy: [llrosslukeme@yahoo.com](mailto:llrosslukeme@yahoo.com)

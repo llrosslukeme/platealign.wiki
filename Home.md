@@ -12,4 +12,4 @@ Public wiki for the PlateAlign iOS app.
 
 - Name: PlateAlign
 - Bundle ID: `app.platealign.ios`
-- Support: [support@platealign.app](mailto:support@platealign.app)
+- Support: [llrosslukeme@yahoo.com](mailto:llrosslukeme@yahoo.com)

@@ -2,7 +2,7 @@
 
 **App:** PlateAlign  
 **Last updated:** December 21, 2026  
-**Contact:** [support@platealign.app](mailto:support@platealign.app)
+**Contact:** [llrosslukeme@yahoo.com](mailto:llrosslukeme@yahoo.com)
 
 By downloading or using PlateAlign, you agree to these Terms of Service.
 
@@ -42,4 +42,4 @@ We may update these Terms. The date at the top of this page will change when we 
 
 ## 8. Contact
 
-Questions about these Terms: [support@platealign.app](mailto:support@platealign.app)
+Questions about these Terms: [llrosslukeme@yahoo.com](mailto:llrosslukeme@yahoo.com)
