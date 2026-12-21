@@ -10,16 +10,16 @@ This In-App Purchase Agreement applies to Credit packs sold in PlateAlign throug
 
 PlateAlign sells consumable Credit packs. Current packs:
 
-| Credits | Price (USD) | Product ID |
-|---------|-------------|------------|
-| 16 | $3.99 | `PlateAlign_399` |
-| 40 | $4.99 | `PlateAlign_499` |
-| 95 | $9.99 | `PlateAlign_999` |
-| 120 | $15.99 | `PlateAlign_1599` |
-| 220 | $19.99 | `PlateAlign_1999` |
-| 520 | $39.99 | `PlateAlign_3999` |
-| 1200 | $69.99 | `PlateAlign_6999` |
-| 2000 | $99.99 | `PlateAlign_9999` |
+| Credits | Price (USD) |
+|---------|-------------|
+| 16 | $3.99 |
+| 40 | $4.99 |
+| 95 | $9.99 |
+| 120 | $15.99 |
+| 220 | $19.99 |
+| 520 | $39.99 |
+| 1200 | $69.99 |
+| 2000 | $99.99 |
 
 Storefront prices may vary by country or region and by Apple’s local price tier. The price shown in the App Store purchase sheet is the price charged.
 
